@@ -774,7 +774,7 @@ const GuestCheckIn = ({ onLogin, onNavigate }: { onLogin: () => void, onNavigate
             <input
               type="text"
               placeholder="e.g. 402"
-              className="w-full bg-slate-100 border-none rounded-2xl py-4 px-6 text-sm font-bold focus:ring-2 focus:ring-secondary/20 transition-all"
+              className="w-full bg-slate-100 text-slate-900 border-none rounded-2xl py-4 px-6 text-sm font-bold focus:ring-2 focus:ring-secondary/20 transition-all"
             />
           </div>
           <div className="space-y-1">
@@ -782,7 +782,7 @@ const GuestCheckIn = ({ onLogin, onNavigate }: { onLogin: () => void, onNavigate
             <input
               type="password"
               placeholder="••••••••"
-              className="w-full bg-slate-100 border-none rounded-2xl py-4 px-6 text-sm font-bold focus:ring-2 focus:ring-secondary/20 transition-all"
+              className="w-full bg-slate-100 text-slate-900 border-none rounded-2xl py-4 px-6 text-sm font-bold focus:ring-2 focus:ring-secondary/20 transition-all"
             />
           </div>
         </div>
@@ -1642,7 +1642,7 @@ const AdminLogin = ({ onLoginSuccess }: { onLoginSuccess: () => void }) => {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full bg-slate-50 border-none rounded-2xl py-4 px-6 text-sm font-bold focus:ring-2 focus:ring-secondary/20 transition-all outline-none"
+              className="w-full bg-slate-50 text-slate-900 border-none rounded-2xl py-4 px-6 text-sm font-bold focus:ring-2 focus:ring-secondary/20 transition-all outline-none"
               required
             />
           </div>
@@ -1652,7 +1652,7 @@ const AdminLogin = ({ onLoginSuccess }: { onLoginSuccess: () => void }) => {
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full bg-slate-50 border-none rounded-2xl py-4 px-6 text-sm font-bold focus:ring-2 focus:ring-secondary/20 transition-all outline-none"
+              className="w-full bg-slate-50 text-slate-900 border-none rounded-2xl py-4 px-6 text-sm font-bold focus:ring-2 focus:ring-secondary/20 transition-all outline-none"
               required
             />
           </div>
